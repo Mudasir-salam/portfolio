@@ -1,0 +1,181 @@
+*{
+    padding:0;
+    margin:0;
+    
+}
+body{
+    background-color:blueviolet;
+}
+#head{
+    text-align:center;
+    height:100px;
+   
+}
+#intro{
+     border:solid;
+    height:auto;
+    width:500px;
+    margin-top:30px;
+    background-color: rgba(21, 208, 214, 0.2);
+    display:inline-block;
+    border-radius:20px;
+}
+#image{
+    border:solid,5px;
+    height:200px;
+    margin-left:41%;
+    border-radius: 30px;
+}
+header{
+    color:white;
+    background-color: rgb(16, 6, 70);
+    height:60px;
+}
+#logo{
+    margin-left:20px;
+    margin-right:300px;
+}
+a{
+    color:white;
+    
+    margin-left:100px;
+    text-decoration-line:none;
+}
+footer{
+    text-align: center;
+    color:white;
+    margin-top: 25px;
+    height:80px;
+    background-color: rgb(16, 6, 70);
+}
+#edu{
+    text-align: center;
+}
+#eduintro{
+    border:solid;
+    height:auto;
+    width:500px;
+    margin-top:30px;
+    background-color: rgba(21, 208, 214, 0.2);
+    display:inline-block;
+    border-radius:20px;
+    margin-bottom:30px;
+
+}
+#lang{
+    border:solid;
+    height:auto;
+    width:300px;
+    margin-top:30px;
+    background-color: rgba(21, 208, 214, 0.2);
+    display:inline-block;
+    border-radius:20px;
+    margin-bottom:30px;
+}
+#interest{
+    border:solid;
+    height:auto;
+    width:300px;
+    margin-top:30px;
+    background-color: rgba(21, 208, 214, 0.2);
+    display:inline-block;
+    border-radius:20px;
+    margin-bottom: 30px;
+}
+#learning{
+    border:solid;
+    height:auto;
+    width:300px;
+    margin-top:30px;
+    background-color: rgba(21, 208, 214, 0.2);
+    display:inline-block;
+    border-radius:20px;
+}
+#projects{
+    text-align: center;
+    
+}
+#Campus{
+    margin-top: 30px;
+}
+#campussystem{
+    border:solid;
+    height:auto;
+    width:300px;
+    margin-top:30px;
+    background-color: rgba(21, 208, 214, 0.2);
+    display:inline-block;
+    border-radius:20px;
+    margin-bottom:30px;
+}
+
+#Zoosystem{
+    border:solid;
+    height:auto;
+    width:300px;
+    margin-top:30px;
+    background-color: rgba(21, 208, 214, 0.2);
+    display:inline-block;
+    border-radius:20px;
+    margin-bottom:30px;
+
+}
+#electionsystem{
+    border:solid;
+    height:auto;
+    width:300px;
+    margin-top:30px;
+    background-color: rgba(21, 208, 214, 0.2);
+    display:inline-block;
+    border-radius:20px;
+    margin-bottom:30px;
+}
+#skills{
+    text-align: center;
+    
+}
+#skillspace{
+    margin-bottom:30px;
+}
+#languageskills{
+    border:solid;
+    height:auto;
+    width:300px;
+    margin-top:30px;
+   background-color: rgba(21, 208, 214, 0.2);
+    display:inline-block;
+    border-radius:20px;
+    margin-bottom:30px;
+
+}
+#webskills{
+     border:solid;
+    height:auto;
+    width:300px;
+    margin-top:30px;
+    background-color: rgba(21, 208, 214, 0.2);
+    display:inline-block;
+    border-radius:20px;
+    margin-bottom:30px; 
+}
+#concepts
+{
+  border:solid;
+    height:auto;
+    width:300px;
+    margin-top:30px;
+    background-color: rgba(21, 208, 214, 0.2);
+    display:inline-block;
+    border-radius:20px;
+    
+}
+#calculator{
+  border:solid;
+    height:auto;
+    width:300px;
+    margin-top:30px;
+    background-color: rgba(21, 208, 214, 0.2);
+    display:inline-block;
+    border-radius:20px;
+
+}
